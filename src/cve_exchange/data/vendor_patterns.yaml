@@ -1,0 +1,574 @@
+# Vendor patterns for CVE description extraction
+# Format: regex_pattern: vendor_name
+# Patterns are matched case-insensitive against CVE descriptions
+#
+# Organized by category for easier maintenance
+# To add new vendors: add pattern under appropriate category
+# The regex should use \b for word boundaries
+
+# =============================================================================
+# Major Tech Companies
+# =============================================================================
+major_tech:
+  '\bMicrosoft\b': microsoft
+  '\bApple\b': apple
+  '\bGoogle\b': google
+  '\bOracle\b': oracle
+  '\bIBM\b': ibm
+  '\bAmazon\b': amazon
+  '\bAWS\b': amazon
+  '\bSalesforce\b': salesforce
+  '\bSAP\b': sap
+  '\bAdobe\b': adobe
+
+# =============================================================================
+# Networking / Security Vendors
+# =============================================================================
+networking:
+  '\bCisco\b': cisco
+  '\bJuniper\b': juniper
+  '\bFortinet\b': fortinet
+  '\bFortiOS\b': fortinet
+  '\bFortiGate\b': fortinet
+  '\bPalo Alto\b': palo_alto_networks
+  '\bPAN-OS\b': palo_alto_networks
+  '\bSophos\b': sophos
+  '\bF5\b(?:\s+BIG-IP)?': f5
+  '\bBIG-IP\b': f5
+  '\bSonicWall\b': sonicwall
+  '\bWatchGuard\b': watchguard
+  '\bBarracuda\b': barracuda
+  '\bCheckpoint\b': checkpoint
+  '\bCheck Point\b': checkpoint
+  '\bPulse Secure\b': pulsesecure
+  '\bIvanti\b': ivanti
+  '\bIvantiCloud\b': ivanti
+  '\bCitrix\b': citrix
+  '\bNetScaler\b': citrix
+  '\bAruba\b': aruba
+  '\bRuckus\b': ruckus
+  '\bUbiquiti\b': ubiquiti
+  '\bMikroTik\b': mikrotik
+
+# =============================================================================
+# Virtualization / Cloud
+# =============================================================================
+virtualization:
+  '\bVMware\b': vmware
+  '\bDocker\b': docker
+  '\bKubernetes\b': kubernetes
+  '\bOpenStack\b': openstack
+  '\bCloudFoundry\b': cloudfoundry
+  '\bRancher\b': rancher
+  '\bPortainer\b': portainer
+  '\bAzure\b': microsoft
+  '\bGCP\b': google
+  '\bQEMU\b': qemu
+
+# =============================================================================
+# Hardware Vendors
+# =============================================================================
+hardware:
+  '\bHP\b(?:E)?': hp
+  '\bDell\b': dell
+  '\bLenovo\b': lenovo
+  '\bSamsung\b': samsung
+  '\bHuawei\b': huawei
+  '\bASUS\b': asus
+  '\bLG\b': lg
+  '\bTCL\b': tcl
+  '\bHisense\b': hisense
+  '\bPhilips\b': philips
+  '\bToshiba\b': toshiba
+  '\bFujitsu\b': fujitsu
+  '\bNEC\b': nec
+  '\bHitachi\b': hitachi
+  '\bSeagate\b': seagate
+  '\bWestern Digital\b': westerndigital
+  '\bSanDisk\b': sandisk
+  '\bKingston\b': kingston
+  '\bCrucial\b': crucial
+
+# =============================================================================
+# Network Equipment (Consumer)
+# =============================================================================
+consumer_network:
+  '\bZyxel\b': zyxel
+  '\bNetgear\b': netgear
+  '\bD-Link\b': dlink
+  '\bTP-Link\b': tp-link
+  '\bLinksys\b': linksys
+
+# =============================================================================
+# Storage / NAS
+# =============================================================================
+storage:
+  '\bQNAP\b': qnap
+  '\bSynology\b': synology
+  '\bMinIO\b': minio
+  '\bCeph\b': ceph
+  '\bGlusterFS\b': gluster
+  '\bLonghorn\b': longhorn
+
+# =============================================================================
+# CMS / Web Platforms
+# =============================================================================
+cms:
+  '\bWordPress\b': wordpress
+  '\bDrupal\b': drupal
+  '\bJoomla\b': joomla
+  '\bShopify\b': shopify
+  '\bMagento\b': magento
+  '\bPrestaShop\b': prestashop
+  '\bOpenCart\b': opencart
+  '\bOsCommerce\b': oscommerce
+  '\bZenCart\b': zencart
+  '\bBigCommerce\b': bigcommerce
+  '\bWix\b': wix
+  '\bSquarespace\b': squarespace
+  '\bWeebly\b': weebly
+
+# =============================================================================
+# WordPress Plugins
+# =============================================================================
+wordpress_plugins:
+  '\bWooCommerce\b': woocommerce
+  '\bElementor\b': elementor
+  '\bYoast\b': yoast
+  '\bWordfence\b': wordfence
+  '\bJetpack\b': jetpack
+  '\bAkismet\b': akismet
+  '\bContact\s+Form\s+7\b': contactform7
+  '\bGravity\s+Forms\b': gravityforms
+  '\bWPForms\b': wpforms
+  '\bAll\s+in\s+One\s+SEO\b': aioseo
+  '\bRank\s+Math\b': rankmath
+  '\bUpdraftPlus\b': updraftplus
+  '\bBackupBuddy\b': backupbuddy
+  '\bDuplicator\b': duplicator
+
+# =============================================================================
+# Web Servers / Proxies
+# =============================================================================
+web_servers:
+  '\bApache\b': apache
+  '\bNginx\b': nginx
+  '\bTomcat\b': apache
+  '\bTraefik\b': traefik
+  '\bEnvoy\b': envoy
+  '\bCloudflare\b': cloudflare
+  '\bAkamai\b': akamai
+  '\bFastly\b': fastly
+  '\bImperva\b': imperva
+  '\bIncapsula\b': imperva
+
+# =============================================================================
+# Databases
+# =============================================================================
+databases:
+  '\bMySQL\b': mysql
+  '\bPostgreSQL\b': postgresql
+  '\bMongoDB\b': mongodb
+  '\bRedis\b': redis
+  '\bElasticsearch\b': elastic
+  '\bLogstash\b': elastic
+  '\bKibana\b': elastic
+  '\bCassandra\b': apache
+  '\bCouchDB\b': apache
+  '\bCouchbase\b': couchbase
+  '\bNeo4j\b': neo4j
+  '\bArangoDB\b': arangodb
+  '\bClickHouse\b': clickhouse
+  '\bTimescaleDB\b': timescale
+  '\bMariaDB\b': mariadb
+  '\bPercona\b': percona
+  '\bCockroachDB\b': cockroachdb
+  '\bTiDB\b': pingcap
+  '\bVitess\b': vitess
+  '\bInfluxDB\b': influxdb
+
+# =============================================================================
+# Message Queues
+# =============================================================================
+message_queues:
+  '\bKafka\b': apache
+  '\bRabbitMQ\b': rabbitmq
+  '\bActiveMQ\b': apache
+  '\bNATS\b': nats
+  '\bPulsar\b': apache
+
+# =============================================================================
+# DevOps / CI/CD
+# =============================================================================
+devops:
+  '\bJenkins\b': jenkins
+  '\bGitLab\b': gitlab
+  '\bGitHub\b': github
+  '\bGitea\b': gitea
+  '\bGogs\b': gogs
+  '\bArgoCD\b': argocd
+  '\bHarbor\b': harbor
+  '\bNexus\b': sonatype
+  '\bArtifactory\b': jfrog
+  '\bJFrog\b': jfrog
+  '\bSonatype\b': sonatype
+
+# =============================================================================
+# Atlassian
+# =============================================================================
+atlassian:
+  '\bAtlassian\b': atlassian
+  '\bConfluence\b': atlassian
+  '\bJira\b': atlassian
+  '\bBitbucket\b': atlassian
+
+# =============================================================================
+# Configuration Management
+# =============================================================================
+config_management:
+  '\bAnsible\b': redhat
+  '\bPuppet\b': puppet
+  '\bChef\b': chef
+  '\bSaltStack\b': saltstack
+  '\bHashiCorp\b': hashicorp
+  '\bVault\b': hashicorp
+  '\bTerraform\b': hashicorp
+  '\bConsul\b': hashicorp
+  '\bNomad\b': hashicorp
+
+# =============================================================================
+# Monitoring / Observability
+# =============================================================================
+monitoring:
+  '\bGrafana\b': grafana
+  '\bPrometheus\b': prometheus
+  '\bZabbix\b': zabbix
+  '\bNagios\b': nagios
+  '\bSolarWinds\b': solarwinds
+  '\bSplunk\b': splunk
+  '\bDatadog\b': datadog
+  '\bNew Relic\b': newrelic
+  '\bDynatrace\b': dynatrace
+  '\bAppDynamics\b': appdynamics
+  '\bPagerDuty\b': pagerduty
+  '\bOpsGenie\b': opsgenie
+
+# =============================================================================
+# Communication / Collaboration
+# =============================================================================
+communication:
+  '\bZoom\b': zoom
+  '\bSlack\b': slack
+  '\bMattermost\b': mattermost
+  '\bRocket\.Chat\b': rocketchat
+  '\bServiceNow\b': servicenow
+
+# =============================================================================
+# Cloud Storage / Sync
+# =============================================================================
+cloud_storage:
+  '\bNextcloud\b': nextcloud
+  '\bownCloud\b': owncloud
+
+# =============================================================================
+# Backup / Recovery
+# =============================================================================
+backup:
+  '\bVeeam\b': veeam
+  '\bCommvault\b': commvault
+  '\bVeritas\b': veritas
+  '\bAcronis\b': acronis
+  '\bGladinet\b': gladinet
+  '\bAccellion\b': accellion
+
+# =============================================================================
+# Security / EDR
+# =============================================================================
+security_edr:
+  '\bTrend Micro\b': trendmicro
+  '\bMcAfee\b': mcafee
+  '\bSymantec\b': symantec
+  '\bKaspersky\b': kaspersky
+  '\bBitdefender\b': bitdefender
+  '\bAvast\b': avast
+  '\bESET\b': eset
+  '\bCrowdStrike\b': crowdstrike
+  '\bSentinelOne\b': sentinelone
+  '\bCarbon Black\b': carbonblack
+  '\bSucuri\b': sucuri
+
+# =============================================================================
+# Vulnerability Scanners
+# =============================================================================
+vuln_scanners:
+  '\bTenable\b': tenable
+  '\bNessus\b': tenable
+  '\bQualys\b': qualys
+  '\bRapid7\b': rapid7
+  '\bInsightVM\b': rapid7
+
+# =============================================================================
+# PAM / Identity
+# =============================================================================
+identity:
+  '\bBeyondTrust\b': beyondtrust
+  '\bCyberArk\b': cyberark
+  '\bManageEngine\b': manageengine
+  '\bZoho\b': zoho
+
+# =============================================================================
+# Industrial / ICS / SCADA
+# =============================================================================
+industrial:
+  '\bMitsubishi\b': mitsubishi
+  '\bSiemens\b': siemens
+  '\bSchneider Electric\b': schneider_electric
+  '\bABB\b': abb
+  '\bRockwell\b': rockwell
+  '\bHoneywell\b': honeywell
+  '\bEmerson\b': emerson
+  '\bGE\b(?:\s+Digital)?': ge
+
+# =============================================================================
+# Operating Systems
+# =============================================================================
+operating_systems:
+  '\bLinux\b': linux
+  '\bFreeBSD\b': freebsd
+  '\bNetBSD\b': netbsd
+  '\bOpenBSD\b': openbsd
+  '\bUbuntu\b': canonical
+  '\bDebian\b': debian
+  '\bRed Hat\b': redhat
+  '\bCentOS\b': centos
+  '\bFedora\b': fedora
+  '\bSUSE\b': suse
+  '\bAndroid\b': google
+  '\biOS\b': apple
+  '\bmacOS\b': apple
+  '\bWindows\b': microsoft
+
+# =============================================================================
+# Browsers
+# =============================================================================
+browsers:
+  '\bChrome\b': google
+  '\bFirefox\b': mozilla
+  '\bMozilla\b': mozilla
+  '\bSafari\b': apple
+  '\bEdge\b': microsoft
+
+# =============================================================================
+# Programming Languages / Frameworks
+# =============================================================================
+programming:
+  '\bPHP\b': php
+  '\bPython\b': python
+  '\bNode\.js\b': nodejs
+  '\bJava\b': oracle
+  '\bSpring\b': vmware
+  '\bLog4j\b': apache
+  '\bStruts\b': apache
+  '\bQuarkus\b': redhat
+
+# =============================================================================
+# Crypto / Security Libraries
+# =============================================================================
+crypto_libs:
+  '\bOpenSSL\b': openssl
+  '\bOpenSSH\b': openssh
+
+# =============================================================================
+# VPN
+# =============================================================================
+vpn:
+  '\bOpenVPN\b': openvpn
+  '\bWireGuard\b': wireguard
+  '\bStrongSwan\b': strongswan
+  '\bNetBird\b': netbird
+
+# =============================================================================
+# Mail Servers
+# =============================================================================
+mail:
+  '\bExim\b': exim
+  '\bPostfix\b': postfix
+  '\bSendmail\b': sendmail
+  '\bDovecot\b': dovecot
+  '\bRoundcube\b': roundcube
+  '\bSquirrelMail\b': squirrelmail
+  '\bMailchimp\b': mailchimp
+  '\bConstant\s+Contact\b': constantcontact
+  '\bSendGrid\b': sendgrid
+  '\bTwilio\b': twilio
+
+# =============================================================================
+# FTP Servers
+# =============================================================================
+ftp:
+  '\bProFTPD\b': proftpd
+  '\bvsftpd\b': vsftpd
+
+# =============================================================================
+# DNS
+# =============================================================================
+dns:
+  '\bBIND\b': isc
+  '\bISC\b': isc
+  '\bdnsmasq\b': dnsmasq
+  '\bPowerDNS\b': powerdns
+  '\bUnbound\b': nlnetlabs
+
+# =============================================================================
+# Service Mesh / Orchestration
+# =============================================================================
+service_mesh:
+  '\bIstio\b': istio
+  '\bLinkerd\b': linkerd
+  '\bEtcd\b': etcd
+  '\bZooKeeper\b': apache
+  '\bMesos\b': apache
+
+# =============================================================================
+# Desktop / GUI
+# =============================================================================
+desktop:
+  '\bGLib\b': gnome
+  '\bGTK\b': gnome
+  '\bGNOME\b': gnome
+  '\bKDE\b': kde
+  '\bPlasma\b': kde
+  '\bXorg\b': xorg
+  '\bX\.Org\b': xorg
+  '\bX11\b': xorg
+  '\bWayland\b': wayland
+  '\bMesa\b': mesa
+  '\bNotepad\s*\+\s*\+': notepadplusplus
+  '\bPlex\b': plex
+  '\bPodman\b': redhat
+
+# =============================================================================
+# CLI / System Tools
+# =============================================================================
+cli_tools:
+  '\bsudo\b': sudo
+  '\bsystemd\b': systemd
+  '\bcurl\b': curl
+  '\bwget\b': gnu
+  '\bGNU\b': gnu
+
+# =============================================================================
+# Media Processing
+# =============================================================================
+media:
+  '\bFFmpeg\b': ffmpeg
+  '\bImageMagick\b': imagemagick
+  '\bGhostscript\b': ghostscript
+  '\bLibtiff\b': libtiff
+
+# =============================================================================
+# Chip / Silicon Vendors
+# =============================================================================
+silicon:
+  '\bNVIDIA\b': nvidia
+  '\bAMD\b': amd
+  '\bIntel\b': intel
+  '\bBroadcom\b': broadcom
+  '\bQualcomm\b': qualcomm
+  '\bMediaTek\b': mediatek
+  '\bRealtek\b': realtek
+  '\bMarvell\b': marvell
+  '\bMellanox\b': mellanox
+
+# =============================================================================
+# Cameras / Surveillance
+# =============================================================================
+surveillance:
+  '\bHikvision\b': hikvision
+  '\bDahua\b': dahua
+  '\bAxis\b': axis
+  '\bBosch\b': bosch
+  '\bHanwha\b': hanwha
+  '\bPanasonic\b': panasonic
+  '\bSony\b': sony
+
+# =============================================================================
+# Printers
+# =============================================================================
+printers:
+  '\bEPSON\b': epson
+  '\bEpson\b': epson
+  '\bCanon\b': canon
+  '\bBrother\b': brother
+  '\bLexmark\b': lexmark
+  '\bXerox\b': xerox
+  '\bRicoh\b': ricoh
+  '\bKonica\b': konica
+  '\bKyocera\b': kyocera
+  '\bSharp\b': sharp
+
+# =============================================================================
+# Payment
+# =============================================================================
+payment:
+  '\bStripe\b': stripe
+  '\bPayPal\b': paypal
+  '\bSquare\b': square
+  '\bBraintree\b': braintree
+
+# =============================================================================
+# Web Hosting
+# =============================================================================
+hosting:
+  '\bGoDaddy\b': godaddy
+  '\bBluehost\b': bluehost
+  '\bHostGator\b': hostgator
+  '\bSiteGround\b': siteground
+
+# =============================================================================
+# Telecom
+# =============================================================================
+telecom:
+  '\bVerizon\b': verizon
+  '\bAT&T\b': att
+  '\bT-Mobile\b': tmobile
+  '\bSprint\b': sprint
+  '\bComcast\b': comcast
+  '\bSpectrum\b': spectrum
+  '\bCox\b': cox
+
+# =============================================================================
+# Transfer / Progress
+# =============================================================================
+transfer:
+  '\bProgress\b': progress
+  '\bMOVEit\b': progress
+
+# =============================================================================
+# Authentication Protocols
+# =============================================================================
+auth_protocols:
+  '\bSAML\b': saml
+  '\bOAuth\b': oauth
+  '\bLDAP\b': ldap
+  '\bKerberos\b': kerberos
+  '\bRadius\b': radius
+  '\bTACACS\b': tacacs
+
+# =============================================================================
+# Misc / Other
+# =============================================================================
+misc:
+  '\bPhloc\b': phloc
+  '\bCOMMAX\b': commax
+  '\bSelea\b': selea
+  '\bAxel\s+Technology\b': axeltechnology
+  '\biStats\b': istats
+  '\bAltcha\b': altcha
+  '\bVirtuaria\b': virtuaria
+  '\bConveyThis\b': conveythis
+  '\bGraham\b': graham
+  '\bVacron\b': vacron
+  '\bOptiLink\b': optilink
+  '\bSerosoft\b': serosoft
+  '\bMelis\b': melis

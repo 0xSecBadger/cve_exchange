@@ -150,7 +150,7 @@ cython_debug/
 *.sqlite3
 cve_exchange.db
 .cve_exchange/
-data/
+/data/
 output/
 reports/
 *.json.tmp
