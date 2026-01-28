@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Microsoft Security Response Center - Security Updates</title>
+  <link href="https://msrc.microsoft.com/update-guide/" rel="alternate"/>
+  <link href="https://msrc.microsoft.com/update-guide/rss" rel="self"/>
+  <updated>2024-01-15T20:00:00Z</updated>
+  <id>https://msrc.microsoft.com/update-guide/</id>
+
+  <entry>
+    <title>Microsoft Exchange Server Remote Code Execution Vulnerability</title>
+    <link href="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-21413"/>
+    <id>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-21413</id>
+    <updated>2024-02-13T18:00:00Z</updated>
+    <summary>A remote code execution vulnerability exists in Microsoft Exchange Server. An attacker who successfully exploited this vulnerability could run arbitrary code in the context of the server's system account. CVE-2024-21413.</summary>
+    <category term="Remote Code Execution"/>
+    <author>
+      <name>Microsoft Security Response Center</name>
+    </author>
+  </entry>
+
+  <entry>
+    <title>Windows Kernel Elevation of Privilege Vulnerability</title>
+    <link href="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-21338"/>
+    <id>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-21338</id>
+    <updated>2024-02-13T18:00:00Z</updated>
+    <summary>An elevation of privilege vulnerability exists in the Windows Kernel. An attacker who successfully exploited this vulnerability could gain SYSTEM privileges. CVE-2024-21338.</summary>
+    <category term="Elevation of Privilege"/>
+    <author>
+      <name>Microsoft Security Response Center</name>
+    </author>
+  </entry>
+
+  <entry>
+    <title>Windows SmartScreen Security Feature Bypass</title>
+    <link href="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-21351"/>
+    <id>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-21351</id>
+    <updated>2024-02-13T18:00:00Z</updated>
+    <summary>A security feature bypass vulnerability exists in Windows SmartScreen. An attacker could bypass SmartScreen protections to execute malicious code. CVE-2024-21351.</summary>
+    <category term="Security Feature Bypass"/>
+    <author>
+      <name>Microsoft Security Response Center</name>
+    </author>
+  </entry>
+
+  <entry>
+    <title>Cisco IOS XE Web UI Command Injection</title>
+    <link href="https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-iosxe-webui-privesc-j22SaA4z"/>
+    <id>CVE-2023-20198</id>
+    <updated>2023-10-16T16:00:00Z</updated>
+    <summary>Cisco IOS XE Web UI contains a privilege escalation vulnerability allowing unauthenticated attackers to create administrative accounts. CVE-2023-20198.</summary>
+    <category term="Privilege Escalation"/>
+    <author>
+      <name>Cisco PSIRT</name>
+    </author>
+  </entry>
+
+  <entry>
+    <title>Cisco IOS XE Web UI Command Injection (Chained)</title>
+    <link href="https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-iosxe-webui-privesc-j22SaA4z"/>
+    <id>CVE-2023-20273</id>
+    <updated>2023-10-20T16:00:00Z</updated>
+    <summary>Cisco IOS XE Web UI command injection vulnerability that can be chained with CVE-2023-20198 for full system compromise. CVE-2023-20273.</summary>
+    <category term="Command Injection"/>
+    <author>
+      <name>Cisco PSIRT</name>
+    </author>
+  </entry>
+</feed>

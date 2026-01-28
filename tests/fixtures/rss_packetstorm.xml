@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Packet Storm Security</title>
+    <link>https://packetstormsecurity.com/</link>
+    <description>Packet Storm Security - Information Security Services, News, Files, Tools, Exploits, Advisories and Whitepapers</description>
+    <language>en-us</language>
+    <lastBuildDate>Mon, 15 Jan 2024 18:00:00 GMT</lastBuildDate>
+    <atom:link href="https://rss.packetstormsecurity.com/files/" rel="self" type="application/rss+xml"/>
+
+    <item>
+      <title>FortiOS 7.4.1 Stack Buffer Overflow</title>
+      <link>https://packetstormsecurity.com/files/177123/fortios741-overflow.txt</link>
+      <description>FortiOS version 7.4.1 suffers from a stack buffer overflow vulnerability. CVE-2024-21762.</description>
+      <pubDate>Fri, 09 Feb 2024 11:00:00 GMT</pubDate>
+      <guid>https://packetstormsecurity.com/files/177123/fortios741-overflow.txt</guid>
+      <category>exploit</category>
+    </item>
+
+    <item>
+      <title>ScreenConnect 23.9.7 Authentication Bypass</title>
+      <link>https://packetstormsecurity.com/files/177145/screenconnect-authbypass.txt</link>
+      <description>ConnectWise ScreenConnect version 23.9.7 authentication bypass proof of concept. CVE-2024-1709 and CVE-2024-1708.</description>
+      <pubDate>Tue, 20 Feb 2024 09:30:00 GMT</pubDate>
+      <guid>https://packetstormsecurity.com/files/177145/screenconnect-authbypass.txt</guid>
+      <category>exploit</category>
+    </item>
+
+    <item>
+      <title>Atlassian Confluence Data Center Template Injection</title>
+      <link>https://packetstormsecurity.com/files/177100/confluence-templateinj.txt</link>
+      <description>Atlassian Confluence Data Center suffers from an OGNL template injection vulnerability. CVE-2023-22527.</description>
+      <pubDate>Wed, 17 Jan 2024 14:15:00 GMT</pubDate>
+      <guid>https://packetstormsecurity.com/files/177100/confluence-templateinj.txt</guid>
+      <category>exploit</category>
+    </item>
+
+    <item>
+      <title>Jenkins CLI Arbitrary File Read</title>
+      <link>https://packetstormsecurity.com/files/177080/jenkins-fileread.txt</link>
+      <description>Jenkins versions prior to 2.442 contain an arbitrary file read vulnerability through the CLI. CVE-2024-23897.</description>
+      <pubDate>Fri, 26 Jan 2024 10:45:00 GMT</pubDate>
+      <guid>https://packetstormsecurity.com/files/177080/jenkins-fileread.txt</guid>
+      <category>exploit</category>
+    </item>
+
+    <item>
+      <title>GitLab CE/EE Account Takeover</title>
+      <link>https://packetstormsecurity.com/files/177050/gitlab-accounttakeover.txt</link>
+      <description>GitLab CE/EE versions before 16.7.2 allow account takeover via password reset. CVE-2023-7028.</description>
+      <pubDate>Thu, 11 Jan 2024 16:00:00 GMT</pubDate>
+      <guid>https://packetstormsecurity.com/files/177050/gitlab-accounttakeover.txt</guid>
+      <category>exploit</category>
+    </item>
+  </channel>
+</rss>

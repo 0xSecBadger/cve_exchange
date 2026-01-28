@@ -1,0 +1,24 @@
+{
+  "status": "OK",
+  "status-code": 200,
+  "version": "1.0",
+  "access": "public",
+  "total": 3,
+  "data": [
+    {
+      "cve": "CVE-2024-99999",
+      "epss": "0.85123",
+      "percentile": "0.99012"
+    },
+    {
+      "cve": "CVE-2024-88888",
+      "epss": "0.45678",
+      "percentile": "0.87654"
+    },
+    {
+      "cve": "CVE-2023-12345",
+      "epss": "0.12345",
+      "percentile": "0.65432"
+    }
+  ]
+}

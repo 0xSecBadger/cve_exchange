@@ -1,0 +1,30 @@
+{
+  "total_count": 4,
+  "incomplete_results": false,
+  "items": [
+    {
+      "name": "fortinet_sslvpn_rce.rb",
+      "path": "modules/exploits/multi/http/fortinet_sslvpn_rce.rb",
+      "html_url": "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/multi/http/fortinet_sslvpn_rce.rb",
+      "sha": "abc123"
+    },
+    {
+      "name": "connectwise_screenconnect_auth_bypass.rb",
+      "path": "modules/exploits/multi/http/connectwise_screenconnect_auth_bypass_CVE-2024-1709.rb",
+      "html_url": "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/multi/http/connectwise_screenconnect_auth_bypass.rb",
+      "sha": "def456"
+    },
+    {
+      "name": "confluence_ognl_injection.rb",
+      "path": "modules/exploits/multi/http/confluence_ognl_injection_CVE-2024-21683.rb",
+      "html_url": "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/multi/http/confluence_ognl_injection.rb",
+      "sha": "ghi789"
+    },
+    {
+      "name": "jenkins_cli_fileread.rb",
+      "path": "modules/auxiliary/scanner/http/jenkins_cli_fileread_CVE-2024-23897.rb",
+      "html_url": "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/http/jenkins_cli_fileread.rb",
+      "sha": "jkl012"
+    }
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "data": {
+    "securityAdvisories": {
+      "nodes": [
+        {
+          "ghsaId": "GHSA-rf4j-j272-fj86",
+          "summary": "Remote Code Execution in FortiOS SSL VPN",
+          "description": "A stack-based buffer overflow vulnerability in FortiOS SSL VPN web portal allows unauthenticated remote attackers to execute arbitrary code via specially crafted HTTP requests.",
+          "severity": "CRITICAL",
+          "publishedAt": "2024-02-08T18:00:00Z",
+          "updatedAt": "2024-02-10T12:00:00Z",
+          "identifiers": [
+            {"type": "CVE", "value": "CVE-2024-21762"},
+            {"type": "GHSA", "value": "GHSA-rf4j-j272-fj86"}
+          ],
+          "references": [
+            {"url": "https://www.fortiguard.com/psirt/FG-IR-24-015"},
+            {"url": "https://nvd.nist.gov/vuln/detail/CVE-2024-21762"}
+          ],
+          "vulnerabilities": {
+            "nodes": [
+              {
+                "package": {"name": "fortios", "ecosystem": "OTHER"},
+                "vulnerableVersionRange": "< 7.4.2",
+                "firstPatchedVersion": {"identifier": "7.4.2"}
+              }
+            ]
+          },
+          "cwes": {
+            "nodes": [
+              {"cweId": "CWE-787", "name": "Out-of-bounds Write"}
+            ]
+          }
+        },
+        {
+          "ghsaId": "GHSA-cw22-44vm-6qp8",
+          "summary": "Authentication Bypass in ConnectWise ScreenConnect",
+          "description": "ConnectWise ScreenConnect versions before 23.9.8 contain an authentication bypass vulnerability allowing unauthenticated access to administrative functions.",
+          "severity": "CRITICAL",
+          "publishedAt": "2024-02-19T20:00:00Z",
+          "updatedAt": "2024-02-21T10:00:00Z",
+          "identifiers": [
+            {"type": "CVE", "value": "CVE-2024-1709"},
+            {"type": "GHSA", "value": "GHSA-cw22-44vm-6qp8"}
+          ],
+          "references": [
+            {"url": "https://www.connectwise.com/company/trust/security-bulletins/screenconnect"}
+          ],
+          "vulnerabilities": {
+            "nodes": [
+              {
+                "package": {"name": "screenconnect", "ecosystem": "OTHER"},
+                "vulnerableVersionRange": "< 23.9.8",
+                "firstPatchedVersion": {"identifier": "23.9.8"}
+              }
+            ]
+          },
+          "cwes": {
+            "nodes": [
+              {"cweId": "CWE-288", "name": "Authentication Bypass Using an Alternate Path or Channel"}
+            ]
+          }
+        },
+        {
+          "ghsaId": "GHSA-j8xg-fqg3-53r7",
+          "summary": "Template Injection in Atlassian Confluence",
+          "description": "Atlassian Confluence Data Center and Server contain an OGNL template injection vulnerability allowing unauthenticated attackers to execute arbitrary code.",
+          "severity": "CRITICAL",
+          "publishedAt": "2024-01-16T14:00:00Z",
+          "updatedAt": "2024-01-18T09:00:00Z",
+          "identifiers": [
+            {"type": "CVE", "value": "CVE-2023-22527"},
+            {"type": "GHSA", "value": "GHSA-j8xg-fqg3-53r7"}
+          ],
+          "references": [
+            {"url": "https://confluence.atlassian.com/security/cve-2023-22527-rce-vulnerability-in-confluence-data-center-and-server-1333990257.html"}
+          ],
+          "vulnerabilities": {
+            "nodes": [
+              {
+                "package": {"name": "confluence", "ecosystem": "OTHER"},
+                "vulnerableVersionRange": ">= 8.0.0, < 8.5.4",
+                "firstPatchedVersion": {"identifier": "8.5.4"}
+              }
+            ]
+          },
+          "cwes": {
+            "nodes": [
+              {"cweId": "CWE-94", "name": "Improper Control of Generation of Code ('Code Injection')"}
+            ]
+          }
+        },
+        {
+          "ghsaId": "GHSA-6vqw-3v5j-54x4",
+          "summary": "Account Takeover via Password Reset in GitLab",
+          "description": "GitLab CE/EE versions before 16.7.2 contain a vulnerability in the password reset functionality that allows attackers to take over arbitrary user accounts.",
+          "severity": "CRITICAL",
+          "publishedAt": "2024-01-11T16:00:00Z",
+          "updatedAt": "2024-01-13T12:00:00Z",
+          "identifiers": [
+            {"type": "CVE", "value": "CVE-2023-7028"},
+            {"type": "GHSA", "value": "GHSA-6vqw-3v5j-54x4"}
+          ],
+          "references": [
+            {"url": "https://about.gitlab.com/releases/2024/01/11/critical-security-release-gitlab-16-7-2-released/"}
+          ],
+          "vulnerabilities": {
+            "nodes": [
+              {
+                "package": {"name": "gitlab", "ecosystem": "OTHER"},
+                "vulnerableVersionRange": "< 16.7.2",
+                "firstPatchedVersion": {"identifier": "16.7.2"}
+              }
+            ]
+          },
+          "cwes": {
+            "nodes": [
+              {"cweId": "CWE-640", "name": "Weak Password Recovery Mechanism for Forgotten Password"}
+            ]
+          }
+        },
+        {
+          "ghsaId": "GHSA-vw22-qm3h-49pr",
+          "summary": "Arbitrary File Read in Jenkins CLI",
+          "description": "Jenkins versions before 2.442 allow attackers to read arbitrary files on the controller via the built-in CLI.",
+          "severity": "HIGH",
+          "publishedAt": "2024-01-24T18:00:00Z",
+          "updatedAt": "2024-01-26T14:00:00Z",
+          "identifiers": [
+            {"type": "CVE", "value": "CVE-2024-23897"},
+            {"type": "GHSA", "value": "GHSA-vw22-qm3h-49pr"}
+          ],
+          "references": [
+            {"url": "https://www.jenkins.io/security/advisory/2024-01-24/"}
+          ],
+          "vulnerabilities": {
+            "nodes": [
+              {
+                "package": {"name": "jenkins", "ecosystem": "MAVEN"},
+                "vulnerableVersionRange": "< 2.442",
+                "firstPatchedVersion": {"identifier": "2.442"}
+              }
+            ]
+          },
+          "cwes": {
+            "nodes": [
+              {"cweId": "CWE-22", "name": "Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal')"}
+            ]
+          }
+        }
+      ],
+      "pageInfo": {
+        "hasNextPage": false,
+        "endCursor": null
+      }
+    }
+  }
+}

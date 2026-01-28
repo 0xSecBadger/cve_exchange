@@ -1,0 +1,27 @@
+{
+  "provider": "Red Hat",
+  "last_updated": "2024-02-15T12:00:00Z",
+  "advisories": [
+    {
+      "id": "RHSA-2024:0001",
+      "title": "Critical: kernel security update",
+      "description": "An update for kernel is now available for Red Hat Enterprise Linux 9. This update fixes CVE-2024-1086 - a use-after-free in netfilter.",
+      "url": "https://access.redhat.com/errata/RHSA-2024:0001",
+      "severity": "Critical"
+    },
+    {
+      "id": "RHSA-2024:0002",
+      "title": "Important: OpenSSH security update",
+      "description": "An update for openssh is available for RHEL 8. Addresses CVE-2024-6387 - race condition in sshd.",
+      "url": "https://access.redhat.com/errata/RHSA-2024:0002",
+      "severity": "Important"
+    },
+    {
+      "id": "RHSA-2024:0003",
+      "title": "Moderate: python security update",
+      "description": "Python security update for CVE-2024-0450 and CVE-2024-0451.",
+      "url": "https://access.redhat.com/errata/RHSA-2024:0003",
+      "severity": "Moderate"
+    }
+  ]
+}

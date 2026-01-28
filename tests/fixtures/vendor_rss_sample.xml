@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Fortinet Security Advisories</title>
+    <link>https://www.fortiguard.com/psirt</link>
+    <description>Fortinet PSIRT Security Advisories</description>
+    <language>en-us</language>
+    <lastBuildDate>Mon, 15 Jan 2024 18:00:00 GMT</lastBuildDate>
+
+    <item>
+      <title>FortiOS - Stack-based buffer overflow in sslvpnd</title>
+      <link>https://www.fortiguard.com/psirt/FG-IR-24-015</link>
+      <description>A stack-based buffer overflow vulnerability in FortiOS sslvpnd may allow a remote unauthenticated attacker to execute arbitrary code. CVE-2024-21762.</description>
+      <pubDate>Fri, 09 Feb 2024 11:00:00 GMT</pubDate>
+      <guid>https://www.fortiguard.com/psirt/FG-IR-24-015</guid>
+    </item>
+
+    <item>
+      <title>FortiOS - Out-of-bounds write in httpd</title>
+      <link>https://www.fortiguard.com/psirt/FG-IR-24-016</link>
+      <description>An out-of-bounds write vulnerability in FortiOS httpd daemon. CVE-2024-23113.</description>
+      <pubDate>Sat, 10 Feb 2024 09:00:00 GMT</pubDate>
+      <guid>https://www.fortiguard.com/psirt/FG-IR-24-016</guid>
+    </item>
+
+    <item>
+      <title>FortiSIEM - Multiple command injection vulnerabilities</title>
+      <link>https://www.fortiguard.com/psirt/FG-IR-24-017</link>
+      <description>Multiple command injection vulnerabilities in FortiSIEM. CVE-2024-23108 and CVE-2024-23109.</description>
+      <pubDate>Mon, 12 Feb 2024 12:00:00 GMT</pubDate>
+      <guid>https://www.fortiguard.com/psirt/FG-IR-24-017</guid>
+    </item>
+
+    <item>
+      <title>General Advisory Without CVE</title>
+      <link>https://www.fortiguard.com/psirt/FG-IR-24-000</link>
+      <description>This is a general advisory about security best practices.</description>
+      <pubDate>Sun, 11 Feb 2024 10:00:00 GMT</pubDate>
+      <guid>https://www.fortiguard.com/psirt/FG-IR-24-000</guid>
+    </item>
+  </channel>
+</rss>

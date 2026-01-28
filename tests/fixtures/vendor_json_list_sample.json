@@ -1,0 +1,17 @@
+[
+  {
+    "title": "VMware vCenter Server Authentication Bypass",
+    "description": "VMware vCenter Server contains an authentication bypass vulnerability. CVE-2024-22252.",
+    "url": "https://www.vmware.com/security/advisories/VMSA-2024-0006.html"
+  },
+  {
+    "title": "VMware ESXi Heap Overflow",
+    "description": "VMware ESXi contains a heap overflow vulnerability in the USB controller. CVE-2024-22253.",
+    "link": "https://www.vmware.com/security/advisories/VMSA-2024-0007.html"
+  },
+  {
+    "title": "General Update Without CVE",
+    "description": "This is a general update announcement without specific CVE.",
+    "url": "https://www.vmware.com/security/advisories/VMSA-2024-0000.html"
+  }
+]

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Apache Security Bulletins</title>
+  <link href="https://www.apache.org/security/" rel="alternate"/>
+  <link href="https://www.apache.org/feeds/security.atom" rel="self"/>
+  <updated>2024-01-15T20:00:00Z</updated>
+  <id>https://www.apache.org/security/</id>
+
+  <entry>
+    <title>Apache Struts Remote Code Execution</title>
+    <link href="https://struts.apache.org/announce-2024#cve-2024-53677"/>
+    <id>https://struts.apache.org/announce-2024#cve-2024-53677</id>
+    <updated>2024-12-15T18:00:00Z</updated>
+    <summary>A remote code execution vulnerability in Apache Struts allows attackers to execute arbitrary code via crafted OGNL expressions. CVE-2024-53677.</summary>
+  </entry>
+
+  <entry>
+    <title>Apache HTTP Server Path Traversal</title>
+    <link href="https://httpd.apache.org/security/vulnerabilities_24.html"/>
+    <id>https://httpd.apache.org/security/cve-2024-38472</id>
+    <updated>2024-07-01T12:00:00Z</updated>
+    <summary>Apache HTTP Server is vulnerable to path traversal allowing attackers to access files outside the document root. CVE-2024-38472.</summary>
+  </entry>
+
+  <entry>
+    <title>Apache Tomcat Information Disclosure</title>
+    <link href="https://tomcat.apache.org/security-11.html"/>
+    <id>https://tomcat.apache.org/security/cve-2024-21733</id>
+    <updated>2024-01-19T10:00:00Z</updated>
+    <summary>An information disclosure vulnerability in Apache Tomcat. CVE-2024-21733.</summary>
+  </entry>
+</feed>

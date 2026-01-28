@@ -1,0 +1,112 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "cve-exchange"
+version = "3.1.0"
+description = "CVE Exchange - Stock Market Style Critical Vulnerability Dashboard"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.12"
+authors = [
+    { name = "CVE Exchange Team" }
+]
+keywords = ["cve", "vulnerability", "security", "dashboard", "trading", "stock-exchange"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: Information Technology",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Security",
+]
+dependencies = [
+    "httpx>=0.27.0,<1.0",
+    "sqlalchemy>=2.0.0,<3.0",
+    "alembic>=1.13.0,<2.0",
+    "pydantic>=2.0.0,<3.0",
+    "pydantic-settings>=2.0.0,<3.0",
+    "typer>=0.12.0,<1.0",
+    "rich>=13.0.0,<15.0",
+    "textual>=0.80.0,<8.0",
+    "feedparser>=6.0.0,<7.0",
+    "python-dateutil>=2.9.0,<3.0",
+    "pyyaml>=6.0.0,<7.0",
+    "tenacity>=8.0.0,<10.0",
+    "aiosqlite>=0.20.0,<1.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0,<10.0",
+    "pytest-asyncio>=0.23.0,<2.0",
+    "pytest-cov>=4.0.0,<6.0",
+    "respx>=0.21.0,<1.0",
+    "freezegun>=1.2.0,<2.0",
+    "ruff>=0.5.0,<1.0",
+    "mypy>=1.10.0,<2.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/0xSecBadger/cve_exchange"
+Documentation = "https://github.com/0xSecBadger/cve_exchange#readme"
+Repository = "https://github.com/0xSecBadger/cve_exchange"
+
+[project.scripts]
+cveexchange = "cve_exchange.cli:app"
+cvex = "cve_exchange.cli:app"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/cve_exchange"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "UP", "B", "C4", "SIM"]
+ignore = ["E501", "E402", "B008", "SIM102", "SIM108", "B007", "E741", "B904", "UP037", "UP047"]
+
+[tool.mypy]
+python_version = "3.12"
+strict = true
+ignore_missing_imports = true
+# Relaxations for gradual adoption
+disallow_untyped_calls = false
+disallow_untyped_defs = false
+disallow_incomplete_defs = false
+
+# Mixin pattern: mixins access attributes from the final composed class
+# This is a known mypy limitation - ignore attr-defined errors for mixins
+[[tool.mypy.overrides]]
+module = "cve_exchange.tui.mixins.*"
+disable_error_code = ["attr-defined", "union-attr"]
+
+[tool.pytest.ini_options]
+asyncio_mode = "strict"
+testpaths = ["tests"]
+addopts = "-v --tb=short"
+filterwarnings = [
+    "ignore::DeprecationWarning",
+]
+
+[tool.coverage.run]
+source = ["src/cve_exchange"]
+branch = true
+omit = [
+    "*/tests/*",
+    "*/__pycache__/*",
+    "*/tui/widgets/*_old*",
+]
+
+[tool.coverage.report]
+exclude_lines = [
+    "pragma: no cover",
+    "if TYPE_CHECKING:",
+    "if __name__ == .__main__.:",
+    "raise NotImplementedError",
+]
+show_missing = true

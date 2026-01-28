@@ -1,0 +1,72 @@
+{
+  "modules": [
+    {
+      "name": "exploit/multi/http/fortinet_sslvpn_rce",
+      "fullname": "Fortinet FortiOS SSL VPN Pre-Auth RCE",
+      "description": "This module exploits a stack-based buffer overflow in FortiOS SSL VPN to achieve remote code execution without authentication.",
+      "rank": "excellent",
+      "references": [
+        {"type": "CVE", "ref": "2024-21762"},
+        {"type": "URL", "ref": "https://www.fortiguard.com/psirt/FG-IR-24-015"}
+      ],
+      "authors": ["Researcher1 <researcher@example.com>"],
+      "disclosure_date": "2024-02-08",
+      "path": "modules/exploits/multi/http/fortinet_sslvpn_rce.rb"
+    },
+    {
+      "name": "exploit/multi/http/connectwise_screenconnect_auth_bypass",
+      "fullname": "ConnectWise ScreenConnect Authentication Bypass RCE",
+      "description": "This module exploits an authentication bypass in ConnectWise ScreenConnect to gain administrative access and execute arbitrary commands.",
+      "rank": "excellent",
+      "references": [
+        {"type": "CVE", "ref": "2024-1709"},
+        {"type": "CVE", "ref": "2024-1708"},
+        {"type": "URL", "ref": "https://www.connectwise.com/company/trust/security-bulletins/screenconnect"}
+      ],
+      "authors": ["Researcher2 <researcher2@example.com>"],
+      "disclosure_date": "2024-02-19",
+      "path": "modules/exploits/multi/http/connectwise_screenconnect_auth_bypass.rb"
+    },
+    {
+      "name": "exploit/multi/http/confluence_ognl_injection",
+      "fullname": "Atlassian Confluence OGNL Injection RCE",
+      "description": "This module exploits an OGNL template injection vulnerability in Atlassian Confluence Data Center and Server.",
+      "rank": "excellent",
+      "references": [
+        {"type": "CVE", "ref": "2023-22527"},
+        {"type": "URL", "ref": "https://confluence.atlassian.com/security/cve-2023-22527-rce-vulnerability-in-confluence-data-center-and-server-1333990257.html"}
+      ],
+      "authors": ["Researcher3 <researcher3@example.com>"],
+      "disclosure_date": "2024-01-16",
+      "path": "modules/exploits/multi/http/confluence_ognl_injection.rb"
+    },
+    {
+      "name": "auxiliary/scanner/http/jenkins_cli_fileread",
+      "fullname": "Jenkins CLI Arbitrary File Read",
+      "description": "This module exploits an arbitrary file read vulnerability in Jenkins CLI to read sensitive files from the server.",
+      "rank": "normal",
+      "references": [
+        {"type": "CVE", "ref": "2024-23897"},
+        {"type": "URL", "ref": "https://www.jenkins.io/security/advisory/2024-01-24/"}
+      ],
+      "authors": ["Researcher4 <researcher4@example.com>"],
+      "disclosure_date": "2024-01-24",
+      "path": "modules/auxiliary/scanner/http/jenkins_cli_fileread.rb"
+    },
+    {
+      "name": "exploit/multi/http/gitlab_password_reset_takeover",
+      "fullname": "GitLab Password Reset Account Takeover",
+      "description": "This module exploits a vulnerability in GitLab password reset functionality to take over arbitrary user accounts.",
+      "rank": "great",
+      "references": [
+        {"type": "CVE", "ref": "2023-7028"},
+        {"type": "URL", "ref": "https://about.gitlab.com/releases/2024/01/11/critical-security-release-gitlab-16-7-2-released/"}
+      ],
+      "authors": ["Researcher5 <researcher5@example.com>"],
+      "disclosure_date": "2024-01-11",
+      "path": "modules/exploits/multi/http/gitlab_password_reset_takeover.rb"
+    }
+  ],
+  "version": "6.3.52",
+  "generated_at": "2024-02-20T10:00:00Z"
+}

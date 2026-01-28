@@ -1,0 +1,26 @@
+[
+  {
+    "name": "CVE-2024-21762",
+    "type": "dir",
+    "html_url": "https://github.com/nomi-sec/PoC-in-GitHub/tree/master/2024/CVE-2024-21762",
+    "url": "https://api.github.com/repos/nomi-sec/PoC-in-GitHub/contents/2024/CVE-2024-21762"
+  },
+  {
+    "name": "CVE-2024-1709.json",
+    "type": "file",
+    "html_url": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2024/CVE-2024-1709.json",
+    "url": "https://api.github.com/repos/nomi-sec/PoC-in-GitHub/contents/2024/CVE-2024-1709.json"
+  },
+  {
+    "name": "CVE-2024-23897",
+    "type": "dir",
+    "html_url": "https://github.com/nomi-sec/PoC-in-GitHub/tree/master/2024/CVE-2024-23897",
+    "url": "https://api.github.com/repos/nomi-sec/PoC-in-GitHub/contents/2024/CVE-2024-23897"
+  },
+  {
+    "name": "CVE-2024-1708",
+    "type": "dir",
+    "html_url": "https://github.com/nomi-sec/PoC-in-GitHub/tree/master/2024/CVE-2024-1708",
+    "url": "https://api.github.com/repos/nomi-sec/PoC-in-GitHub/contents/2024/CVE-2024-1708"
+  }
+]

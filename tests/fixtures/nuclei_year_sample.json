@@ -1,0 +1,26 @@
+[
+  {
+    "name": "CVE-2024-21762.yaml",
+    "type": "file",
+    "html_url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2024/CVE-2024-21762.yaml",
+    "download_url": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/main/http/cves/2024/CVE-2024-21762.yaml"
+  },
+  {
+    "name": "CVE-2024-1709.yaml",
+    "type": "file",
+    "html_url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2024/CVE-2024-1709.yaml",
+    "download_url": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/main/http/cves/2024/CVE-2024-1709.yaml"
+  },
+  {
+    "name": "CVE-2024-23897.yaml",
+    "type": "file",
+    "html_url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2024/CVE-2024-23897.yaml",
+    "download_url": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/main/http/cves/2024/CVE-2024-23897.yaml"
+  },
+  {
+    "name": "CVE-2024-1708.yaml",
+    "type": "file",
+    "html_url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2024/CVE-2024-1708.yaml",
+    "download_url": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/main/http/cves/2024/CVE-2024-1708.yaml"
+  }
+]

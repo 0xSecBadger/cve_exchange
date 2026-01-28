@@ -1,0 +1,26 @@
+[
+  {
+    "name": "CVE-2024-21762",
+    "type": "dir",
+    "html_url": "https://github.com/trickest/cve/tree/main/2024/CVE-2024-21762",
+    "url": "https://api.github.com/repos/trickest/cve/contents/2024/CVE-2024-21762"
+  },
+  {
+    "name": "CVE-2024-1709",
+    "type": "dir",
+    "html_url": "https://github.com/trickest/cve/tree/main/2024/CVE-2024-1709",
+    "url": "https://api.github.com/repos/trickest/cve/contents/2024/CVE-2024-1709"
+  },
+  {
+    "name": "CVE-2024-23897",
+    "type": "dir",
+    "html_url": "https://github.com/trickest/cve/tree/main/2024/CVE-2024-23897",
+    "url": "https://api.github.com/repos/trickest/cve/contents/2024/CVE-2024-23897"
+  },
+  {
+    "name": "CVE-2024-1708.md",
+    "type": "file",
+    "html_url": "https://github.com/trickest/cve/blob/main/2024/CVE-2024-1708.md",
+    "url": "https://api.github.com/repos/trickest/cve/contents/2024/CVE-2024-1708.md"
+  }
+]
