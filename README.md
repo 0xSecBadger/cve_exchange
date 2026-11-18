@@ -1,30 +1,29 @@
 # CVE Exchange
 
-**Stop chasing vulnerability intel across fragmented sources. Get it all in one terminal.**
+**A Python terminal dashboard for collecting, reviewing and prioritizing vulnerability information.**
 
 ---
 
 ## The Problem
 
-If you've worked in security, you know the drill:
+Vulnerability review combines information from several sources:
 
-- **Telegram bots** that flood you with noise or miss what matters
-- **Twitter/X feeds** that require constant scrolling and hope
-- **Email alerts** buried under hundreds of daily notifications
-- **NVD alone** which tells you nothing about real-world exploitation
-- **Scattered sources** requiring 10 tabs open, each with different formats
+- CVE records and severity data
+- Reports of exploitation and ransomware use
+- Public exploits and proof-of-concept repositories
+- Detection templates and vendor advisories
 
-You're always late. By the time you learn about a critical vulnerability through these channels, attackers already have weaponized exploits. Defenders are always playing catch-up.
+These sources describe different aspects of a vulnerability. Reviewing them together helps organize the information used for prioritization.
 
 ---
 
 ## The Solution
 
-CVE Exchange is a **Bloomberg Terminal for vulnerabilities** - a single interface that aggregates 13 intelligence sources, calculates real-time exploitability scores, and surfaces threats before they propagate through mainstream channels.
+CVE Exchange is a **Python terminal application for vulnerability monitoring and prioritization**. It includes 13 source adapters, normalizes collected records and calculates an explainable, weighted Hot Score.
 
 ![CVE Exchange Terminal Interface](assets/screenshot.png)
 
-**For terminal-first security researchers** who want their vuln intel where they already live - in the terminal, running 24/7, auto-updating, zero browser tabs required.
+**For terminal-first security researchers** who want to review vulnerability records, filter results and maintain watchlists in a terminal interface.
 
 ---
 
@@ -32,24 +31,24 @@ CVE Exchange is a **Bloomberg Terminal for vulnerabilities** - a single interfac
 
 I built CVE Exchange because I needed a tool that:
 
-1. **Runs in tmux all day** - No browser tabs, no web apps, no distractions
-2. **Updates automatically** - New CVEs and intelligence appear in real-time
-3. **Prioritizes by actual risk** - Not just CVSS, but exploitation evidence
-4. **Gets intel first** - Before Telegram bots, before Twitter, before everyone else
+1. **Supports terminal workflows** - Review records through a keyboard-driven interface
+2. **Provides update commands** - Retrieve vulnerability data from configured sources
+3. **Combines prioritization signals** - Use CVSS, EPSS, KEV membership and exploit information
+4. **Organizes ongoing review** - Filter records and maintain watchlists
 
-The stock market metaphor isn't accidental. CVEs behave like stocks:
-- **Price = Hot Score** (0-100) - calculated from real signals, not just severity
+The interface uses a stock-market metaphor to organize vulnerability information:
+- **Price = Hot Score** (0-100) - a weighted prioritization score
 - **Ticker tape** - scrolling feed of activity just like a trading floor
-- **Time windows** - 1m, 5m, 1h, 24h, 7d... exactly like market analysis
+- **Time windows** - 1m, 5m, 1h, 24h, 7d... for filtering records
 - **Watchlist** - track CVEs you're monitoring, just like your portfolio
 
 ---
 
-## What Makes It Different
+## Features
 
-### 13 Intelligence Sources vs One
+### Source Adapters
 
-Most tools use NVD and call it a day. CVE Exchange aggregates:
+The [source registry](src/cve_exchange/sources/__init__.py) contains 13 adapters. Its default source list contains eight entries. The adapters cover:
 
 | Tier | Sources | Intelligence |
 |------|---------|--------------|
@@ -57,13 +56,15 @@ Most tools use NVD and call it a day. CVE Exchange aggregates:
 | **Exploit Intel** | ExploitDB, PacketStorm, Metasploit, Nuclei, GitHub PoCs, Trickest | Weaponized code, detection templates, proof-of-concepts |
 | **Threat Intel** | InTheWild, AttackerKB, GitHub Advisories, Vendor Feeds | Active exploitation, expert assessments, patch data |
 
-When a CVE gets added to CISA KEV at 2am, you'll know before your Telegram bot wakes up.
+Retrieved data depends on the enabled adapters, credentials and upstream availability.
 
-### Hot Score: Prioritization That Makes Sense
+### Hot Score: Weighted Prioritization
 
-CVSS 9.8 means nothing if there's no exploit. CVSS 7.0 matters a lot if it's being actively exploited.
+The Hot Score adds configured weights for CVSS severity, EPSS, KEV membership, exploit maturity, attack characteristics and other signals, then caps the total at 100. The [scoring implementation](src/cve_exchange/score.py) returns the score and a breakdown of its contributing factors.
 
-The Hot Score weighs what actually matters:
+This application-specific heuristic supports prioritization. It is not a calibrated exploitation probability or a measurement of an organization's actual risk.
+
+Selected weights:
 
 ```
 +50  CISA KEV (confirmed exploitation)
@@ -77,11 +78,11 @@ The Hot Score weighs what actually matters:
 ...
 ```
 
-**One rule: KEV alone = CRITICAL.** If CISA says it's being exploited, you should care.
+**Within this application, scores of 50 or more are labeled CRITICAL.** KEV membership contributes 50 points by itself. This is the dashboard's prioritization label, not a CVSS rating.
 
-### Real-Time Classification
+### Rule-Based Classification
 
-Every CVE is automatically tagged:
+Classification uses CWE mappings and description patterns to assign vulnerability-type labels:
 
 | Code | Type | Detection Method |
 |------|------|------------------|
@@ -93,7 +94,7 @@ Every CVE is automatically tagged:
 | PRIV | Privilege Escalation | Description analysis |
 | ... | 20+ types | Multi-layer detection |
 
-No more reading descriptions to figure out impact.
+Use these labels to filter records, then inspect source descriptions and references when assessing impact.
 
 ---
 
@@ -285,3 +286,4 @@ MIT License - See [LICENSE](LICENSE)
 ---
 
 *Built for defenders who live in the terminal.*
+
